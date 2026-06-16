@@ -1,0 +1,3 @@
+<?php $x0 = $this->xml;
+$v165_0 = $x0->xpath("url[1]");
+echo $this->getValue($v165_0);

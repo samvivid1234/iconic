@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'Public Sans Local';
+    src: url('PublicSansThin-Light.woff2') format('woff2'),
+        url('PublicSansThin-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Public Sans Local';
+    src: url('PublicSansThin-SemiBold.woff2') format('woff2'),
+        url('PublicSansThin-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Public Sans Local';
+    src: url('PublicSansThin-Regular.woff2') format('woff2'),
+        url('PublicSansThin-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Public Sans Local';
+    src: url('PublicSansThin-Medium.woff2') format('woff2'),
+        url('PublicSansThin-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
